@@ -1,5 +1,5 @@
-# YouTube Ad Revenue Predictor (Streamlit)
-
+# YouTube Ad Revenue Predictor (Streamlit) 
+https://al-ml-youtube-revenue-predictor-app-cuhvpkcyshywo56hnxxe2f.streamlit.app/
 A Streamlit web app that predicts **YouTube ad revenue (USD)** from video engagement metrics using a pre-trained scikit-learn model.
 
 ## What this project does
